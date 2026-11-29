@@ -15,7 +15,7 @@
       "bundleIdentifier": "com.ytfortv.hylance",
       "developerName": "Hylance Developer Group",
       "subtitle": "Watch YouTube as if you are on an actual TV.",
-      "localizedDescription": "YT for TV\nWatch YouTube in its Leanback TV interface on your iPad. It's the same big-screen interface normally reserved for smart TVs, with an on-screen remote, swipe navigation, and a Liquid Glass UI built for iPadOS 26.\n\nFeatures-\nYouTube Leanback UI: loads youtube.com/tv with a Samsung Smart TV user agent to unlock the full big-screen interface.\nOn-screen remote: a floating glass button opens a remote with a D-pad, OK, Back, Play/Pause (the icon and label switch with playback), and Home.\nSwipe navigation: swipe to move around the interface. Swipe down during a video to go back.\nLiquid Glass UI: every control uses interactive glass, with red accents on the main actions.\nButton sounds: iPads have no Taptic Engine, so presses play a short click, a little different each time. iPhones use haptics. You can turn this off in Settings.\nLandscape only: portrait shows a reminder until you rotate the device.\nOffline screen: a friendly message appears when the connection drops, and the app reloads when it returns.\nSettings panel: reload, go home, auto-hide the remote during video playback, sound or haptic feedback, About App, and Export IPA.\nAbout panel: version, build number, copyright, and a shortcut to What's New.\nExport IPA: packages the app as a sideloadable .ipa from the Settings panel.",
+      "localizedDescription": "YT for TV\nWatch YouTube in its Leanback TV interface on your iPad. It's the same big-screen interface normally reserved for smart TVs, with an on-screen remote, swipe navigation, and a Liquid Glass UI built for iPadOS 26.\n\nFeatures-\nYouTube Leanback UI: loads youtube.com/tv with a Samsung Smart TV user agent to unlock the full big-screen interface.\nOn-screen remote: a floating glass button opens a remote with a D-pad, OK, Back, Play/Pause (the icon and label switch with playback), and Home.\nSwipe navigation: swipe to move around the interface. Swipe down during a video to go back.\nLiquid Glass UI: every control uses interactive glass, with red accents on the main actions.\nButton sounds: iPads have no Taptic Engine, so presses play a short click, a little different each time. iPhones use haptics. You can turn this off in Settings.\nLandscape only: portrait shows a reminder until you rotate the device.\nOffline screen: a friendly message appears when the connection drops, and the app reloads when it returns.\nFoldable iPhone support: Open, Laptop, or Tent mode.\nUpdate checker: the app tells you when a new version is ready.\nFeedback and support: send feedback, email support, visit the website, or watch the YouTube channel from the About panel.\nAdd Hylance Source: add this source to SideStore from the About panel.\nReset App: sign out, clear web data, and restore every setting to its default.\nSettings panel: reload, go home, auto-hide the remote during video playback, sound or haptic feedback, About App, Export IPA, and Reset App.\nAbout panel: version, build number, copyright, and links to Features, What's New, GitHub, the website, YouTube, and support.\nExport IPA: packages the app as a sideloadable .ipa from the Settings panel.",
       "iconURL": "https://i.imgur.com/LdWpxSm.png",
       "tintColor": "#ff0052",
       "category": "entertainment",
@@ -35,6 +35,15 @@
         ]
       },
       "versions": [
+        {
+          "version": "2.1",
+          "date": "2026-11-29T12:00:00+08:00",
+          "localizedDescription": "Foldable iPhone support, update checker, feedback and support links, Features list, Reset App, and a Hylance source button.",
+          "downloadURL": "https://github.com/pixel-guys-projects/YT-for-TV/releases/download/v2.1/Release-2.1.ipa",
+          "size": 3620000,
+          "buildVersion": "imp15c",
+          "minOSVersion": "26.0"
+        },
         {
           "version": "2.0",
           "date": "2026-11-12T08:00:00+08:00",
