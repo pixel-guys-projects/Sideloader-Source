@@ -7,4 +7,4 @@ My apps source on Sidestore, AltStore, LiveContainer, and other sideloading mark
 3. Done, install any app you want,
 
 ## Contains
-- YT for TV
+- YT for TV versions 2.0 and 2.1
